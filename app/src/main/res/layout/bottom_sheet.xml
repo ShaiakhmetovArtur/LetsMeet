@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://android.com"
+android:layout_width="match_parent"
+android:layout_height="wrap_content" >
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Полоска-индикатор для свайпа закрытия -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="16dp"
+        android:background="#D1D5DB" />
+
+    <!-- НАЗВАНИЕ ВСТРЕЧИ -->
+    <TextView
+        android:id="@+id/bs_meeting_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/alata"
+        android:text="Название встречи"
+        android:textColor="#1F2937"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp" />
+
+    <!-- БЛОК: ДАТА И ВРЕМЯ -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="14dp"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:layout_width="23dp"
+            android:layout_height="23dp"
+            android:src="@android:drawable/ic_menu_my_calendar"
+            app:tint="#6B7280" />
+
+        <TextView
+            android:id="@+id/bs_meeting_date_time"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:fontFamily="@font/alata"
+            android:text="28 мая 2026, в 19:57"
+            android:textColor="#4B5563"
+            android:textSize="15sp" />
+    </LinearLayout>
+
+    <!-- БЛОК: АДРЕС -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="20dp"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:src="@android:drawable/ic_menu_compass"
+            app:tint="#6B7280" />
+
+        <TextView
+            android:id="@+id/bs_meeting_address"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:fontFamily="@font/alata"
+            android:text="Адрес не указан"
+            android:textColor="#4B5563"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <!-- РАЗДЕЛИТЕЛЬНАЯ ЛИНИЯ -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#E5E7EB"
+        android:layout_marginBottom="16dp" />
+
+    <!-- ОПИСАНИЕ -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Описание"
+        android:textColor="#9CA3AF"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textAllCaps="true"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:id="@+id/bs_meeting_description"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/alata"
+        android:text="Здесь будет подробное описание встречи, которое оставил создатель."
+        android:textColor="#374151"
+        android:textSize="15sp"
+        android:layout_marginBottom="20dp" />
+
+    <!-- СОЗДАТЕЛЬ -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Организатор"
+        android:textColor="#9CA3AF"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textAllCaps="true"
+        android:layout_marginBottom="8dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="20dp">
+
+        <TextView
+            android:id="@+id/bs_creator_avatar"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:background="@drawable/avatar_photo"
+            android:textColor="@android:color/white"
+            android:text="C"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/bs_creator_name"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginStart="12dp"
+            android:paddingBottom="4dp"
+            android:gravity="center"
+            android:fontFamily="@font/alata"
+            android:text="username"
+            android:textColor="#1F2937"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- УЧАСТНИКИ -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Участники"
+        android:textColor="#9CA3AF"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textAllCaps="true"
+        android:layout_marginBottom="6dp"/>
+
+    <TextView
+        android:id="@+id/bs_meeting_participants"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/alata"
+        android:text="Иван, Мария, Александр"
+        android:textColor="#4B5563"
+        android:textSize="15sp"
+        android:layout_marginBottom="10dp" />
+
+</LinearLayout>
+</androidx.core.widget.NestedScrollView>
+

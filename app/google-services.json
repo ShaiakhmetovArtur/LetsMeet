@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "107677989503",
+    "project_id": "lets-meet-autorization",
+    "storage_bucket": "lets-meet-autorization.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:107677989503:android:f4b24cd316e535ccdcdd4a",
+        "android_client_info": {
+          "package_name": "com.example.letsmeet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAmYdlUju5jBdhDRLP-aS98UGAJDEdTeA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

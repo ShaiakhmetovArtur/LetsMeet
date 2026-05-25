@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="welcome_phone_number">Ваш номер телефона</string>
+    <string name="welcome_hello">Здравствуйте!</string>
+    <string name="welcome_nickname">Ваше имя</string>
+    <string name="welcome_photo_text">Ваше фото</string>
+    <string name="search_text">Поиск мест</string>
+    <string name="create_meeting_heat_text">Создать встречу</string>
+    <string name="meeting_name">Название:</string>
+    <string name="meeting_address">Адрес:</string>
+    <string name="meeting_date">Дата:</string>
+    <string name="meeting_time">Время:</string>
+    <string name="meeting_description">Описание:</string>
+    <string name="list_meetings">Встречи:</string>
+    <string name="meeting_players">Пригласить:</string>
+    <string name="friends_button">Найти</string>
+    <string name="settings_profile">Профиль</string>
+    <string name="settings">Настройки</string>
+    <string name="settings_nickname">Имя:</string>
+    <string name="settings_friends">Друзья:</string>
+    <string name="create_meeting_add">Добавить</string>
+    <string name="accepted_meetings">Принятые</string>
+    <string name="request_meetings">Запросы</string>
+    <string name="my_meetings">Мои</string>
+    <string name="agree">Принять</string>
+    <string name="decline">Отклонить</string>
+    <string name="your_meeting">Ваша встреча</string>
+    <string name="no_meetings">Нет встреч</string>
+</resources>

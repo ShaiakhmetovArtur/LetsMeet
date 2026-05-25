@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/welcome"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".WelcomeView">
+
+    <ImageButton
+        android:id="@+id/language"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="-7dp"
+        android:layout_marginTop="2dp"
+        android:background="@color/background"
+        android:padding="9dp"
+        android:scaleType="centerCrop"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/global"
+        app:tint="@color/main" />
+
+    <TextView
+        android:id="@+id/welcome_hello"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="48dp"
+        android:fontFamily="@font/alata"
+        android:gravity="center"
+        android:text="@string/welcome_hello"
+        android:textSize="32sp"
+        app:layout_constraintBottom_toTopOf="@id/welcome_number"
+        />
+
+    <EditText
+        android:id="@+id/welcome_number"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/welcome_editnumber_unfocused"
+        android:textColorHint="@color/stroke_unfocus"
+        android:textColor="@color/text"
+        android:gravity="center_vertical"
+        android:focusable="true"
+        android:elevation="4dp"
+        android:focusableInTouchMode="true"
+        android:fontFamily="@font/alata"
+        android:hint="@string/welcome_phone_number"
+        android:inputType="phone"
+        android:minHeight="40dp"
+        android:padding="9dp"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+
+    <ImageButton
+        android:id="@+id/nextButton1"
+        android:layout_width="47dp"
+        android:layout_height="47dp"
+        android:layout_marginEnd="6dp"
+        android:background="@drawable/rounded_icon"
+        android:padding="6dp"
+        android:scaleType="centerCrop"
+        app:layout_constraintRight_toRightOf="@+id/welcome_number"
+        app:layout_constraintTop_toTopOf="@+id/welcome_number"
+        app:layout_constraintBottom_toBottomOf="@id/welcome_number"
+        app:srcCompat="@drawable/next"
+        android:elevation="4dp"
+        app:tint="@color/stroke_unfocus" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

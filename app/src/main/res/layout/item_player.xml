@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:gravity="center_vertical">
+
+    <TextView
+        android:id="@+id/player_avatar"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:fontFamily="@font/alata"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:padding="3dp"
+        android:textAllCaps="true"
+        android:layout_marginStart="0dp"
+        android:layout_marginEnd="12dp"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:layout_gravity="center_vertical"
+        android:background="@drawable/avatar_photo" />
+
+    <TextView
+        android:id="@+id/player_nickname"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="4dp"
+        android:fontFamily="@font/alata"
+        android:gravity="center_vertical"
+        android:text="@string/welcome_hello"
+        android:textSize="14sp"
+        android:layout_weight="1"
+        />
+
+    <TextView
+        android:id="@+id/player_phone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="4dp"
+        android:layout_weight="1"
+        android:fontFamily="@font/alata"
+        android:gravity="center"
+        android:text="@string/welcome_hello"
+        android:textSize="14sp"
+        />
+
+    <CheckBox
+        android:id="@+id/player_action_button"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+
+        />
+</LinearLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="stroke_unfocus">#CCCCCC</color>
+    <color name="stroke_focus">#2196F3</color>
+    <color name="stroke_error">#FF0800</color>
+    <color name="background">#FCF5FD</color>
+    <color name="text">#49454F</color>
+    <color name="light_text">#888789</color>
+    <color name="text_error">#FF0800</color>
+    <color name="light_grey">#D4D4D4</color>
+    <color name="grey">#A9A9A9</color>
+    <color name="main">#111184</color>
+    <color name="light_main">#1919C4</color>
+    <color name="so_white">#FAFAFA</color>
+    <color name="half_black">#232323</color>
+    <color name="green">#89F336</color>
+    <color name="red">#BF2233</color>
+</resources>

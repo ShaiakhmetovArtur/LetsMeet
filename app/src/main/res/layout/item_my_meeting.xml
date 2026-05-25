@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="8dp"
+    >
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@drawable/meetings"
+        android:padding="12dp" >
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/item_meeting_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/alata"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="2dp"
+            android:text="name"
+            android:textSize="18sp"
+            android:textColor="@color/half_black"/>
+
+        <TextView
+            android:id="@+id/item_meeting_address"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/alata"
+            android:gravity="center_vertical"
+            android:text="address"
+            android:textSize="14sp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            >
+
+            <TextView
+                android:id="@+id/meeting_friend_nickname"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="2dp"
+                android:fontFamily="@font/alata"
+                android:gravity="center_vertical"
+                android:text="@string/your_meeting"
+                android:textSize="14sp"
+                />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/meeting_time"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/alata"
+            android:layout_marginEnd="4dp"
+            android:gravity="end"
+            android:padding="4dp"
+            android:layout_weight="1"
+            android:text="19:57"
+            android:textSize="16sp"
+            android:textColor="@color/half_black" />
+
+        <TextView
+            android:id="@+id/meeting_date"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/alata"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:gravity="bottom|end"
+            android:padding="4dp"
+            android:text="01.03.2026"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
